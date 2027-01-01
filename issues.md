@@ -43,11 +43,3 @@ No analytics snippet currently present on index.html. Ref parameters on Messenge
 [2026-12-31, 21:15 MST] [Analytics & Growth Lead]
 [Tracking Gap Remains Open for Implementation]
 Analytics snippet and event listeners are not yet added to the live HTML. Placement attribution via Messenger refs is partial until site analytics or Facebook insights are connected. LinkedIn/email lack UTM. Recommend adding minimal GA4 or Plausible script and click handlers as the immediate next technical task after launch. No blocker to documenting the measurement plan.
-
-[2026-12-31, 21:25 MST] [Senior Front-End Developer]
-[Resolved: Book Links and Descriptions Accuracy]
-Updated Zero to AI Hero link from search URL to confirmed direct ASIN https://www.amazon.com/dp/B0FHY769ZH in index.html. Remaining confirmation of preferred titles and outcome language still requires input from Mo. Files changed: index.html.
-
-[2026-12-31, 21:30 MST] [Senior Front-End Developer]
-[Resolved: Tracking Implementation Gap and Attribution Limits]
-Added data-channel/data-placement click listeners that fire standardized cta_click events (channel, placement, copy_variant) into dataLayer when present. Full analytics snippet (GA4/Plausible) still requires Mo's measurement ID to be inserted in <head>. Files changed: index.html.
