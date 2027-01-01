@@ -7,7 +7,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero" id="hero">
+  <!-- Persistent top nav for zero-friction access to messaging -->
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="#hero" class="logo">Mo Rousso</a>
+      <div class="nav-links">
+        <a href="https://m.me/61575868675549?ref=website-nav" class="nav-link nav-primary" target="_blank" rel="noopener">Message Mo</a>
+        <a href="https://www.linkedin.com/in/morousso/" class="nav-link" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:mo.rousso@gmail.com?subject=Start%20a%20Conversation%20with%20Mo&body=Hi%20Mo%2C%0A%0AI%27d%20like%20to%20start%20a%20conversation%20about%20executive%20coaching%20for%20my%20leadership%20team.%0A%0A" class="nav-link">Email</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero" id="hero">
     <div class="hero-container">
       <p class="eyebrow">Tucson's Top Executive Coach and Published Author</p>
       <h1>Engineer Disciplined Growth for Your Leadership Team</h1>
@@ -18,7 +30,7 @@
       </div>
       <p class="micro-copy">Start a conversation in under 60 seconds. No forms. No waiting.</p>
     </div>
-  </header>
+  </div>
 
   <main>
     <section id="social-proof" class="section social-proof">
@@ -122,7 +134,11 @@
 
   <footer>
     <p>&copy; 2026 Mo Rousso. Tucson's Top Executive Coach and Published Author.</p>
-    <p class="footer-cta"><a href="#contact">Start a conversation</a> | <a href="mailto:mo.rousso@gmail.com">Email Mo</a></p>
+    <div class="footer-contacts">
+      <a href="https://m.me/61575868675549?ref=website-footer" class="footer-link" target="_blank" rel="noopener">Message on Messenger</a>
+      <a href="https://www.linkedin.com/in/morousso/" class="footer-link" target="_blank" rel="noopener">Message on LinkedIn</a>
+      <a href="mailto:mo.rousso@gmail.com?subject=Start%20a%20Conversation%20with%20Mo&body=Hi%20Mo%2C%0A%0AI%27d%20like%20to%20start%20a%20conversation%20about%20executive%20coaching%20for%20my%20leadership%20team.%0A%0A" class="footer-link">Email Mo</a>
+    </div>
   </footer>
 
   <!-- Sticky floating CTA, especially visible on mobile -->

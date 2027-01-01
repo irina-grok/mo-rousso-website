@@ -11,6 +11,7 @@ body {
   color: #1a1a1a;
   background: #ffffff;
   padding-bottom: 80px; /* Space for sticky CTA */
+  padding-top: 64px; /* Space for fixed header */
 }
 
 .container {
@@ -19,9 +20,89 @@ body {
   padding: 0 1.5rem;
 }
 
+/* Persistent Site Header / Nav */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #0f172a;
+  color: #ffffff;
+  z-index: 1001;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.logo:hover {
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+.nav-primary {
+  background: #0084ff;
+  color: #ffffff;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.nav-primary:hover {
+  background: #0066cc;
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+  .nav-links {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  body {
+    padding-top: 96px;
+  }
+}
+
 /* Hero */
 .hero {
-  min-height: 100vh;
+  min-height: calc(100vh - 64px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -423,7 +504,7 @@ body {
 }
 
 footer {
-  padding: 2rem 1.5rem;
+  padding: 2.5rem 1.5rem;
   text-align: center;
   font-size: 0.9rem;
   color: #64748b;
@@ -431,16 +512,27 @@ footer {
   background: #ffffff;
 }
 
-.footer-cta {
-  margin-top: 0.75rem;
+.footer-contacts {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
 }
 
-.footer-cta a {
+.footer-link {
   color: #0084ff;
   text-decoration: none;
-  margin: 0 0.5rem;
+  font-weight: 500;
 }
 
-.footer-cta a:hover {
+.footer-link:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .footer-contacts {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
 }
