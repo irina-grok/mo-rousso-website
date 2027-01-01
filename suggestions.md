@@ -31,3 +31,7 @@ Add official book cover images next to each card for visual recognition and trus
 [2026-12-31, 21:10 MST] [UX Conversion Designer]
 [Conversation Funnel Optimizations]
 Add a small Messenger icon to the sticky button and primary CTAs for instant visual recognition. Test a short delay before showing the sticky button on desktop (or hide on large screens if hero CTA is sufficient). Consider a lightweight chat-style micro-interaction or "Usually replies within X hours" trust line near contact options. If LinkedIn member ID is available, switch secondary links to direct messaging compose URLs. Track all channel clicks via UTM/ref parameters and prioritize Messenger as the primary success metric. On mobile, ensure sticky button does not obscure footer content permanently (current padding helps). Test A/B on contact section order or whether collapsing secondary options improves primary conversion.
+
+[2026-12-31, 20:52 MST] [CRO Friction Specialist]
+[Further Friction Reductions]
+Add Messenger icon to nav primary and sticky for faster recognition. On desktop, consider collapsing secondary nav links into a "Contact" dropdown if space tightens. Test A/B of header primary text ("Message Mo" vs "Start Chat"). If LinkedIn member ID becomes available, replace profile links with direct messaging compose URLs. Track clicks from new nav and footer refs. Consider a one-line "Usually replies within a few hours" under header or contact. Hide sticky on large desktop if header + hero CTAs suffice, or delay its appearance.

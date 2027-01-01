@@ -31,3 +31,7 @@ Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0G
 [2026-12-31, 21:10 MST] [UX Conversion Designer]
 [CTA Channel Testing and Email Confirmation]
 Sticky Messenger button and all m.me links still require real-user testing on mobile and desktop to confirm chat opens correctly with Mo. LinkedIn remains a profile link (not a direct compose); a member-specific messaging URL would reduce friction if available. Email uses public mo.rousso@gmail.com from the original site and Facebook page—confirm this is the preferred address and that Mo monitors it. Pre-filled mailto body may be adjusted based on preferred intake language.
+
+[2026-12-31, 20:52 MST] [CRO Friction Specialist]
+[Header Mobile Stacking and Link Testing]
+Fixed header stacks vertically on mobile (<640px) to fit links; may slightly increase initial load height. All new nav and footer links use same Messenger deep link and confirmed email. Still requires end-to-end real-user testing of m.me and LinkedIn on mobile/desktop. LinkedIn remains profile (no direct compose available without member ID). Confirm preferred email address is monitored.
