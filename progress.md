@@ -23,3 +23,7 @@ Reviewed and refined the early social proof section. Tightened quotes from Scott
 [2026-12-31, 20:55 MST] [Brand Storyteller]
 [About / Authority Section Implemented]
 Reviewed current site files and README. Added a concise About section after social proof that reinforces Tucson roots (University of Arizona BS/MBA), three decades of operator-to-founder experience scaling HelioPower, current Leadership Lab and coaching practice focused on disciplined growth with Scaling Up/Metronomics plus practical AI, and published books as thought leadership. Included a soft LinkedIn message CTA plus repeated primary Messenger and secondary LinkedIn buttons. Updated style.css for clean, readable bio layout that supports the funnel.
+
+[2026-12-31, 21:05 MST] [Product Marketing Specialist]
+[Books Section Implemented]
+Reviewed repo, README strategy, and public Amazon listings for Mo Rousso's AI for Small Businesses series. Added a Books section after the About section with four book cards in a responsive grid. Each card has an outcome-focused short description and a working Amazon link (direct product pages where available; search for Zero to AI Hero). Section intro and closing note reinforce that books support credibility and optional insight while the primary goal remains starting a conversation via Messenger or LinkedIn. Repeated primary and secondary CTAs with ref=website-books. Updated style.css for clean card layout matching site design. Books treated strictly as secondary value.
