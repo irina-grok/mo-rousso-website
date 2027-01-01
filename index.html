@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mo Rousso | Tucson's Top Executive Coach and Published Author</title>
   <link rel="stylesheet" href="style.css">
+  <!-- Analytics: Add GA4 or Plausible snippet here when measurement ID is available. Event listeners fire cta_click. -->
 </head>
 <body>
   <!-- Persistent top nav for zero-friction access to messaging -->
@@ -12,7 +13,10 @@
     <nav class="nav-container">
       <a href="#hero" class="logo">Mo Rousso</a>
       <div class="nav-links">
-        <a href="https://m.me/61575868675549?ref=website-nav" class="nav-link nav-primary" target="_blank" rel="noopener" data-channel="messenger" data-placement="nav" aria-label="Message Mo on Messenger">Message Mo</a>
+        <a href="https://m.me/61575868675549?ref=website-nav" class="nav-link nav-primary" target="_blank" rel="noopener" data-channel="messenger" data-placement="nav" aria-label="Message Mo on Messenger">
+          <svg class="icon-messenger" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2C6.477 2 2 6.145 2 11.243c0 2.906 1.447 5.503 3.706 7.21V22l3.385-1.859c.902.25 1.86.385 2.909.385 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.058 12.43l-2.555-2.724-4.99 2.724 5.49-5.832 2.617 2.724 4.928-2.724-5.49 5.832z"/></svg>
+          Message Mo
+        </a>
         <a href="https://www.linkedin.com/in/morousso/" class="nav-link" target="_blank" rel="noopener" data-channel="linkedin" data-placement="nav">LinkedIn</a>
         <a href="mailto:mo.rousso@gmail.com?subject=Start%20a%20Conversation%20with%20Mo&body=Hi%20Mo%2C%0A%0AI%27d%20like%20to%20start%20a%20conversation%20about%20executive%20coaching%20for%20my%20leadership%20team.%0A%0A" class="nav-link" data-channel="email" data-placement="nav">Email</a>
       </div>
@@ -142,7 +146,7 @@
           <a href="https://www.linkedin.com/in/morousso/" class="btn btn-secondary contact-btn" target="_blank" rel="noopener" data-channel="linkedin" data-placement="contact">Message on LinkedIn</a>
           <a href="mailto:mo.rousso@gmail.com?subject=Start%20a%20Conversation%20with%20Mo&body=Hi%20Mo%2C%0A%0AI%27d%20like%20to%20start%20a%20conversation%20about%20executive%20coaching%20for%20my%20leadership%20team.%0A%0A" class="btn btn-tertiary contact-btn" data-channel="email" data-placement="contact">Email Mo</a>
         </div>
-        <p class="micro-copy">Messenger typically gets the quickest reply. LinkedIn and email work too—just start the conversation.</p>
+        <p class="micro-copy">Messenger typically gets the quickest reply—usually within a few hours. LinkedIn and email work too—just start the conversation.</p>
       </div>
     </section>
   </main>
@@ -161,5 +165,24 @@
     <svg class="icon-messenger" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2C6.477 2 2 6.145 2 11.243c0 2.906 1.447 5.503 3.706 7.21V22l3.385-1.859c.902.25 1.86.385 2.909.385 5.523 0 10-4.145 10-9.243S17.523 2 12 2zm1.058 12.43l-2.555-2.724-4.99 2.724 5.49-5.832 2.617 2.724 4.928-2.724-5.49 5.832z"/></svg>
     Message Mo
   </a>
+
+  <script>
+  // Click tracking foundation for cta_click events (ready for GA4/dataLayer or Plausible)
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('[data-channel]').forEach(function(el) {
+      el.addEventListener('click', function() {
+        var detail = {
+          event: 'cta_click',
+          channel: this.getAttribute('data-channel'),
+          placement: this.getAttribute('data-placement') || 'unknown',
+          copy_variant: (this.textContent || '').trim().replace(/\s+/g, ' ')
+        };
+        if (window.dataLayer) {
+          window.dataLayer.push(detail);
+        }
+      });
+    });
+  });
+  </script>
 </body>
 </html>

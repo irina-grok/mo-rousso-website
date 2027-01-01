@@ -68,10 +68,10 @@ Testimonials are pulled from Mo's LinkedIn recommendations to build social proof
 ## Current Architecture
 
 Single-page static site:
-- `index.html` — full markup with semantic sections: fixed header nav, hero, social-proof (testimonials), about, books, contact, footer, and sticky floating CTA.
-- `style.css` — all styles (responsive grids, fixed header, sticky CTA, cards, buttons, focus states).
+- `index.html` — full markup with semantic sections: fixed header nav (with Messenger icon), hero, social-proof (testimonials), about, books, contact, footer, and sticky floating CTA. Includes inline script for cta_click event listeners.
+- `style.css` — all styles (responsive grids, fixed header, sticky CTA, cards, buttons, focus states, nav icon alignment).
 - Markdown logs: `progress.md`, `issues.md`, `suggestions.md`.
-- No build step, no external assets currently; icons are inline SVGs. All conversation links are direct (m.me, LinkedIn profile, mailto).
+- No build step, no external assets currently; icons are inline SVGs. All conversation links are direct (m.me, LinkedIn profile, mailto). Tracking foundation is client-side and ready for analytics snippet.
 
 ## Reference Links
 
@@ -92,8 +92,8 @@ Single-page static site:
 3. **About / Authority Section** — Complete. Concise bio with Tucson roots, HelioPower experience, Leadership Lab, and books mention; soft LinkedIn CTA.
 4. **Books Section** — Complete. Four outcome-focused cards with working Amazon links; treated as secondary.
 5. **Clear Conversation CTAs** — Complete. Sticky Message Mo button, dedicated Contact section with three channels, repeated CTAs throughout.
-6. **Reduce Friction** — Complete. Fixed top nav and footer with one-click Messenger/LinkedIn/Email links; no forms.
-7. **Measurement & Iteration** — Partially complete. Unique ref parameters and data-channel/data-placement attributes in place; analytics snippet and event listeners still pending.
+6. **Reduce Friction** — Complete. Fixed top nav (with icon) and footer with one-click Messenger/LinkedIn/Email links; no forms.
+7. **Measurement & Iteration** — Partially complete. Unique ref parameters, data-channel/data-placement attributes, and client-side cta_click listeners in place (push to dataLayer). Full analytics snippet pending Mo's measurement ID.
 
 ---
 

@@ -47,3 +47,7 @@ Completed Step 7 review. Confirmed unique Messenger ref parameters across all pl
 [2026-12-31, 21:25 MST] [Senior Front-End Developer]
 [CTA Recognition and Tracking Foundations]
 Added inline Messenger SVG icons to all primary Messenger buttons (hero, section CTAs, contact, sticky) for faster visual recognition. Added data-channel and data-placement attributes on every conversation CTA for future event tracking. Updated Zero to AI Hero Amazon link to confirmed ASIN. Improved button layout to inline-flex for icon alignment. Strengthened focus-visible styles for accessibility. Files changed: index.html, style.css.
+
+[2026-12-31, 21:30 MST] [Senior Front-End Developer]
+[CTA Recognition, Trust Signals, and Tracking Foundation]
+Added Messenger icon to fixed nav primary CTA for faster recognition. Strengthened reply-speed trust line in contact section. Implemented client-side click listeners on all data-channel CTAs that push cta_click events to dataLayer (ready for GA4/Plausible). Files changed: index.html, style.css.

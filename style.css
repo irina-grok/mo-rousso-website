@@ -84,11 +84,20 @@ button:focus-visible {
   padding: 0.4rem 0.9rem;
   border-radius: 6px;
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
 }
 
 .nav-primary:hover {
   background: #0066cc;
   color: #ffffff;
+}
+
+.nav-primary .icon-messenger {
+  width: 0.95em;
+  height: 0.95em;
+  flex-shrink: 0;
 }
 
 @media (max-width: 640px) {

@@ -47,3 +47,7 @@ Immediate: Add GA4 (or Plausible) snippet + dataLayer/event listeners for cta_cl
 [2026-12-31, 21:25 MST] [Senior Front-End Developer]
 [Resolved: Add Messenger icon to primary button / sticky for recognition]
 Implemented inline SVG Messenger icons on all primary Messenger CTAs (hero, section groups, contact, sticky) and updated button display to inline-flex for proper alignment. Data attributes added for future tracking listeners. Files changed: index.html, style.css.
+
+[2026-12-31, 21:30 MST] [Senior Front-End Developer]
+[Resolved: Messenger icon on nav primary / reply-time trust line]
+Added inline Messenger SVG to the fixed header primary link and updated CSS for alignment. Enhanced contact micro-copy with “usually within a few hours” trust signal. Files changed: index.html, style.css.
