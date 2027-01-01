@@ -19,3 +19,7 @@ Public LinkedIn profile shows only two full recommendations (Scott Gordon and In
 [2026-12-31, 20:50 MST] [Social Proof Strategist]
 [Recommendation Relevance and Completeness]
 Available public LinkedIn recommendations are from the solar/HelioPower era. While strong for credibility, they are less directly relevant to current executive coaching positioning. Full set of 7 remains inaccessible without login. Coaching-specific client quotes exist on Activate Group site but were not used to stay strictly within the specified LinkedIn source.
+
+[2026-12-31, 20:55 MST] [Brand Storyteller]
+[Bio Accuracy and Specificity]
+About copy is based on public sources (LinkedIn, interviews, company sites). Specific details such as exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes should be confirmed with Mo for maximum credibility and to avoid any overstatement. Books are mentioned generally; individual Amazon links will be added in the dedicated Books section.
