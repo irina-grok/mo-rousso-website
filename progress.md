@@ -55,3 +55,7 @@ Added Messenger icon to fixed nav primary CTA for faster recognition. Strengthen
 [2026-12-31, 21:51 MST] [Content Guard / Project Owner]
 [Original Testimonials Restored + Source of Truth]
 Created `testimonials.json` with all six original, unmodified LinkedIn recommendations (Scott Gordon, Inderpreet Wadhwa, Steve Huang, Jonah Liebes, Greg Rosen, Thomas R Bietsch Sr). Restored full original recommendation text in the social-proof section (three cards: Scott, Inderpreet, Steve). Added explicit Rules section to README: testimonials must remain original and unmodified; `testimonials.json` is the source of truth. Added developer suggestion to load the JSON via DOM manipulation into a carousel so all six can be shown without altering wording. Files: testimonials.json, index.html, README.md, suggestions.md, progress.md.
+
+[2026-12-31, 22:05 MST] [Senior Front-End Developer]
+[Testimonials Carousel Implemented]
+Replaced static three-card grid with a responsive carousel that fetches and renders all six original, unmodified recommendations from testimonials.json. One full quote shown at a time with prev/next buttons, dots, auto-advance (10s, pause on hover/focus), keyboard arrow support, and LinkedIn links on recommender names. Preserves exact quote text. Files changed: index.html, style.css.
