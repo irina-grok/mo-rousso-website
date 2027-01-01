@@ -15,3 +15,7 @@ Headline is strong and authentic; keep it. For higher conversion, experiment wit
 [2026-12-31, 20:45 MST] [Social Proof Strategist]
 [Social Proof Enhancements]
 Once full recommendations are available, expand to 4–5 cards and prioritize coaching-era testimonials (post-HelioPower) for stronger relevance to current executive coaching positioning. Add a single short quote line in the hero fold for immediate social proof. Consider photo or LinkedIn profile links for recommenders if available. Test rotating or carousel format on mobile. Request permission to use full quotes and titles; offer to send recommenders a link to the live section. Track Messenger clicks originating from the social-proof section via the ref parameter.
+
+[2026-12-31, 20:50 MST] [Social Proof Strategist]
+[Prioritize Coaching Testimonials]
+Request full LinkedIn recommendation texts from Mo and prioritize any post-2019 coaching-era ones. Supplement or replace solar-era quotes with public client testimonials from Activate Group (e.g., Andy Konopacki, CEO of VM3; Caleb Duncan, CEO of Pro Source Home Buyers) for stronger relevance to executive coaching outcomes. Place one ultra-short quote in the hero. Add LinkedIn profile links next to names where available.
