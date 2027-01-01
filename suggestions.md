@@ -27,3 +27,7 @@ Add a professional headshot of Mo beside the bio text on desktop for stronger pe
 [2026-12-31, 21:05 MST] [Product Marketing Specialist]
 [Books Section Enhancements]
 Add official book cover images next to each card for visual recognition and trust (source from Amazon or Mo). Replace Zero to AI Hero search link with a confirmed direct ASIN once verified. Add a single series link or "Start with Book 1" callout. Consider a soft "Discuss which book fits your stage" line that routes back to Messenger. Track Amazon clicks separately but keep them secondary; prioritize Messenger ref parameters from this section. Test whether showing only the most relevant book (e.g., Freedom Machine or the Control book) for executive audiences improves focus.
+
+[2026-12-31, 21:10 MST] [UX Conversion Designer]
+[Conversation Funnel Optimizations]
+Add a small Messenger icon to the sticky button and primary CTAs for instant visual recognition. Test a short delay before showing the sticky button on desktop (or hide on large screens if hero CTA is sufficient). Consider a lightweight chat-style micro-interaction or "Usually replies within X hours" trust line near contact options. If LinkedIn member ID is available, switch secondary links to direct messaging compose URLs. Track all channel clicks via UTM/ref parameters and prioritize Messenger as the primary success metric. On mobile, ensure sticky button does not obscure footer content permanently (current padding helps). Test A/B on contact section order or whether collapsing secondary options improves primary conversion.
