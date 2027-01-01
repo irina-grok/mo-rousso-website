@@ -23,3 +23,7 @@ Available public LinkedIn recommendations are from the solar/HelioPower era. Whi
 [2026-12-31, 20:55 MST] [Brand Storyteller]
 [Bio Accuracy and Specificity]
 About copy is based on public sources (LinkedIn, interviews, company sites). Specific details such as exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes should be confirmed with Mo for maximum credibility and to avoid any overstatement. Books are mentioned generally; individual Amazon links will be added in the dedicated Books section.
+
+[2026-12-31, 21:05 MST] [Product Marketing Specialist]
+[Book Links and Descriptions Accuracy]
+Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0GJPCKHCW, B0F2Z5RDNB). Zero to AI Hero uses a search URL because a clean primary US ASIN was not immediately confirmed in public results. Outcome descriptions are synthesized from public Amazon blurbs and series descriptions; confirm exact preferred titles, editions, and short outcome language with Mo. Book covers or images were not added to keep the section lightweight and secondary.
