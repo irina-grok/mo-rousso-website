@@ -51,3 +51,7 @@ Added inline Messenger SVG icons to all primary Messenger buttons (hero, section
 [2026-12-31, 21:30 MST] [Senior Front-End Developer]
 [CTA Recognition, Trust Signals, and Tracking Foundation]
 Added Messenger icon to fixed nav primary CTA for faster recognition. Strengthened reply-speed trust line in contact section. Implemented client-side click listeners on all data-channel CTAs that push cta_click events to dataLayer (ready for GA4/Plausible). Files changed: index.html, style.css.
+
+[2026-12-31, 21:51 MST] [Content Guard / Project Owner]
+[Original Testimonials Restored + Source of Truth]
+Created `testimonials.json` with all six original, unmodified LinkedIn recommendations (Scott Gordon, Inderpreet Wadhwa, Steve Huang, Jonah Liebes, Greg Rosen, Thomas R Bietsch Sr). Restored full original recommendation text in the social-proof section (three cards: Scott, Inderpreet, Steve). Added explicit Rules section to README: testimonials must remain original and unmodified; `testimonials.json` is the source of truth. Added developer suggestion to load the JSON via DOM manipulation into a carousel so all six can be shown without altering wording. Files: testimonials.json, index.html, README.md, suggestions.md, progress.md.
