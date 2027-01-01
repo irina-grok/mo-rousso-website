@@ -19,19 +19,3 @@ About copy is based on public sources (LinkedIn, interviews, company sites). Spe
 [2026-12-31, 21:05 MST] [Product Marketing Specialist]
 [Book Links and Descriptions Accuracy]
 Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0GJPCKHCW, B0F2Z5RDNB). Zero to AI Hero uses a search URL because a clean primary US ASIN was not immediately confirmed in public results. Outcome descriptions are synthesized from public Amazon blurbs and series descriptions; confirm exact preferred titles, editions, and short outcome language with Mo. Book covers or images were not added to keep the section lightweight and secondary.
-
-[2026-12-31, 20:55 MST] [Analytics & Growth Lead]
-[Tracking Implementation Gap and Attribution Limits]
-No analytics snippet currently present on index.html. Ref parameters on Messenger links provide basic placement signal only if Facebook Page Insights or external UTM capture is configured; they do not automatically flow into site analytics. LinkedIn and email clicks lack any tracking parameters. Without GA4/Plausible + event listeners (or equivalent), click volume by placement and copy cannot be measured accurately. End-to-end Messenger open rates and reply rates remain untracked until Mo or a connected tool reports them. A/B testing of button copy requires either manual weekly swaps or a lightweight client-side implementation that does not yet exist.
-
-[2026-12-31, 21:15 MST] [Analytics & Growth Lead]
-[Tracking Gap Remains Open for Implementation]
-Analytics snippet and event listeners are not yet added to the live HTML. Placement attribution via Messenger refs is partial until site analytics or Facebook insights are connected. LinkedIn/email lack UTM. Recommend adding minimal GA4 or Plausible script and click handlers as the immediate next technical task after launch. No blocker to documenting the measurement plan.
-
-[2027-01-01, 00:28 MST] [QA Specialist]
-[Testimonials failed to load — RESOLVED]
-Browser console InvalidCharacterError on classList.add('quote-collapsed is-collapsed'). Fixed in js/utils.js with classTokens helper + classList.add.apply / remove.apply. Also restored escapeHtml entity encoding. Relative fetch to db/testimonials.json returns 200 on GitHub Pages. After deploy the carousel should populate with original unmodified recommendations. No CTA changes.
-
-[2027-01-01, 00:56 MST] [UX Conversion Designer]
-[Hero personability — RESOLVED]
-Issue #5 requested PNG portrait in front of hero + MP4 behind blue gradient. Implemented responsive circular portrait + muted looping video background with gradient overlay. Conversation CTAs remain the visual and functional priority. External asset URLs used; recommend hosting locally if hotlinking is restricted.
