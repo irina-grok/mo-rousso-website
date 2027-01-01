@@ -1,6 +1,6 @@
 {
   "source": "Amazon product pages and high-fidelity cover images",
-  "note": "Cover images use Amazon high-res landing images or public high-fidelity sources (e.g. SA Examiner). Freedom Machine and Zero to AI Hero covers left empty pending stable Amazon image extraction (bot protection). Original descriptions preserved.",
+  "note": "Cover images use Amazon high-res landing images or public high-fidelity sources. All four books now have coverImage URLs.",
   "books": [
     {
       "id": "let-ai-do-it",
@@ -23,7 +23,7 @@
       "title": "Freedom Machine",
       "description": "Build a business that runs without you—AI plus smart teams for automation, scale, and time back.",
       "amazonUrl": "https://www.amazon.com/dp/B0F2Z5RDNB",
-      "coverImage": "",
+      "coverImage": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81DTv6INTtL._AC_UL900_SY900_QL70_.jpg",
       "asin": "B0F2Z5RDNB"
     },
     {
@@ -31,7 +31,7 @@
       "title": "Zero to AI Hero",
       "description": "Founder’s playbook for creating unstoppable AI-first businesses with discipline and governance.",
       "amazonUrl": "https://www.amazon.com/dp/B0FHY769ZH",
-      "coverImage": "",
+      "coverImage": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/714xJXDxTML._AC_UL900_SY900_QL70_.jpg",
       "asin": "B0FHY769ZH"
     }
   ]
