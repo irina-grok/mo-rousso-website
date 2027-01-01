@@ -55,3 +55,7 @@ Added data-channel/data-placement click listeners that fire standardized cta_cli
 [2026-12-31, 22:45 MST] [Senior JavaScript Developer]
 [Resolved: Testimonials did not load]
 Moved testimonials.json to db/testimonials.json and updated DATA_URL in js/testimonials.js to 'db/testimonials.json'. Updated architecture.md and README.md with the new file structure. Original recommendation text left unmodified. Root file deleted. Carousel should now load correctly when served over HTTP. Files changed: db/testimonials.json, js/testimonials.js, architecture.md, README.md; deleted testimonials.json.
+
+[2027-01-01, 00:00 MST] [Senior JavaScript Developer]
+[Resolved: There are no pictures of books. (issue #3)]
+Implemented dynamic books section: db/books.json holds titles, descriptions, Amazon URLs, and coverImage fields (Amazon high-res for Let AI Do It; high-fidelity Amazon-sourced covers for How to Build...; empty for the remaining two pending stable Amazon landing image extraction). js/books.js fetches and populates #books-grid with cards including <img class="book-cover"> when present. index.html mount point emptied and script added (load order preserved). main.js inits MoBooks. CSS added for covers. High-fidelity 3D mockups not generated as binary assets; current covers are high-res product images suitable for the secondary books section. Files changed: db/books.json, js/books.js, js/main.js, index.html, style.css, architecture.md, README.md, progress.md, issues.md.
