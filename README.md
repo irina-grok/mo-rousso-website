@@ -23,7 +23,7 @@ Books (Amazon links) and LinkedIn recommendations support trust and authority. T
 | **Hero** | Position Mo; primary Messenger CTA + LinkedIn |
 | **Social proof** | Carousel of original LinkedIn recommendations from `db/testimonials.json` |
 | **About** | Authority bio (Tucson / UA, HelioPower, Leadership Lab, books) + soft LinkedIn CTA |
-| **Books** | Four AI-for-small-business titles with working Amazon links |
+| **Books** | Four AI-for-small-business titles with working Amazon links and cover images from `db/books.json` |
 | **Contact** | Messenger / LinkedIn / Email side by side |
 | **Nav + sticky + footer** | One-click messaging from anywhere |
 
@@ -36,7 +36,8 @@ mo-rousso-website/
 ├── index.html           # Markup + CTAs (no business logic)
 ├── style.css            # Layout and components
 ├── db/
-│   └── testimonials.json # LinkedIn recommendations (do not alter wording)
+│   ├── testimonials.json # LinkedIn recommendations (do not alter wording)
+│   └── books.json        # Book titles, descriptions, Amazon links, cover images
 ├── architecture.md      # JS structure and function reference
 ├── progress.md          # Implementation log
 ├── issues.md            # Open / resolved issues
@@ -45,10 +46,11 @@ mo-rousso-website/
 └── js/
     ├── utils.js         # Shared card truncate/expand (MoUtils)
     ├── testimonials.js  # DOM carousel from JSON (MoTestimonials)
+    ├── books.js         # DOM books grid from JSON (MoBooks)
     └── main.js          # Boot + CTA dataLayer tracking
 ```
 
-Script load order is fixed: **utils → testimonials → main**. Details: [architecture.md](./architecture.md).
+Script load order is fixed: **utils → testimonials → books → main**. Details: [architecture.md](./architecture.md).
 
 ---
 
@@ -80,7 +82,7 @@ python3 -m http.server 8080
 npx serve .
 ```
 
-Open `http://localhost:8080`. `fetch('db/testimonials.json')` requires a local server (not `file://`).
+Open `http://localhost:8080`. `fetch('db/testimonials.json')` and `fetch('db/books.json')` require a local server (not `file://`).
 
 ---
 
