@@ -23,3 +23,7 @@ Request full LinkedIn recommendation texts from Mo and prioritize any post-2019 
 [2026-12-31, 20:55 MST] [Brand Storyteller]
 [About Section Authority Enhancements]
 Add a professional headshot of Mo beside the bio text on desktop for stronger personal connection. Include a short list or icons of key credentials (University of Arizona, Scaling Up certified, Activate Group, Leadership Lab founder). Once books section is built, link the AI series mention to the books area. Consider a one-line client outcome or coaching result if approved. Soft LinkedIn CTA is present; test making it more prominent on mobile.
+
+[2026-12-31, 21:05 MST] [Product Marketing Specialist]
+[Books Section Enhancements]
+Add official book cover images next to each card for visual recognition and trust (source from Amazon or Mo). Replace Zero to AI Hero search link with a confirmed direct ASIN once verified. Add a single series link or "Start with Book 1" callout. Consider a soft "Discuss which book fits your stage" line that routes back to Messenger. Track Amazon clicks separately but keep them secondary; prioritize Messenger ref parameters from this section. Test whether showing only the most relevant book (e.g., Freedom Machine or the Control book) for executive audiences improves focus.
