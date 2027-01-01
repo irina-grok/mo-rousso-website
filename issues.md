@@ -39,3 +39,7 @@ Fixed header stacks vertically on mobile (<640px) to fit links; may slightly inc
 [2026-12-31, 20:55 MST] [Analytics & Growth Lead]
 [Tracking Implementation Gap and Attribution Limits]
 No analytics snippet currently present on index.html. Ref parameters on Messenger links provide basic placement signal only if Facebook Page Insights or external UTM capture is configured; they do not automatically flow into site analytics. LinkedIn and email clicks lack any tracking parameters. Without GA4/Plausible + event listeners (or equivalent), click volume by placement and copy cannot be measured accurately. End-to-end Messenger open rates and reply rates remain untracked until Mo or a connected tool reports them. A/B testing of button copy requires either manual weekly swaps or a lightweight client-side implementation that does not yet exist.
+
+[2026-12-31, 21:15 MST] [Analytics & Growth Lead]
+[Tracking Gap Remains Open for Implementation]
+Analytics snippet and event listeners are not yet added to the live HTML. Placement attribution via Messenger refs is partial until site analytics or Facebook insights are connected. LinkedIn/email lack UTM. Recommend adding minimal GA4 or Plausible script and click handlers as the immediate next technical task after launch. No blocker to documenting the measurement plan.
