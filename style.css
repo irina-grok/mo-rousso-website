@@ -23,6 +23,7 @@ body {
 .nav-links a {
   font-size: 0.85rem; font-weight: 600; text-decoration: none;
   padding: 0.4rem 0.85rem; border-radius: 6px; color: #fff;
+  display: inline-flex; align-items: center; gap: 0.35rem;
 }
 .nav-links .nav-messenger { background: #0084ff; }
 .nav-links .nav-messenger:hover { background: #0066cc; }
@@ -50,7 +51,7 @@ body {
 @media (min-width: 640px) {
   .cta-group { flex-direction: row; justify-content: center; gap: 1.25rem; }
 }
-.btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+.btn svg, .nav-links svg, .sticky-cta svg { width: 20px; height: 20px; flex-shrink: 0; }
 
 /* Hero */
 .hero {
@@ -161,18 +162,21 @@ body {
 .book-card {
   background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem;
   box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+  display: flex; flex-direction: column; align-items: center;
 }
 .book-cover {
   width: 100%;
-  max-width: 200px;
+  max-width: 180px;
   height: auto;
   display: block;
   margin: 0 auto 1rem;
-  border-radius: 4px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  transition: transform 0.2s ease;
 }
-.book-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: #0f172a; }
-.book-card p { font-size: 0.95rem; color: #475569; margin-bottom: 1rem; }
+.book-cover:hover { transform: scale(1.03); }
+.book-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: #0f172a; text-align: center; }
+.book-card p { font-size: 0.95rem; color: #475569; margin-bottom: 1rem; text-align: center; }
 .book-card a {
   font-weight: 600; color: #0084ff; text-decoration: none;
 }
