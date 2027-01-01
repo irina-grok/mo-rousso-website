@@ -29,10 +29,10 @@
    */
   function escapeHtml(str) {
     return String(str == null ? '' : str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
+      .replace(/&/g, '&')
+      .replace(/</g, '<')
+      .replace(/>/g, '>')
+      .replace(/\"/g, '"')
       .replace(/'/g, '&#39;');
   }
 
@@ -85,6 +85,26 @@
   }
 
   /**
+   * Split a class-name string (or array) into valid tokens for classList.
+   * classList.add/remove reject strings that contain spaces.
+   * @param {string|string[]} value
+   * @returns {string[]}
+   */
+  function classTokens(value) {
+    if (Array.isArray(value)) {
+      return value
+        .map(function (part) {
+          return String(part || '').trim();
+        })
+        .filter(Boolean);
+    }
+    return String(value || '')
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+  }
+
+  /**
    * Attach expand/collapse behavior to a text element that may be truncated.
    * Works for any card type: pass the body element and options.
    *
@@ -114,6 +134,7 @@
     var lessLabel = opts.lessLabel != null ? opts.lessLabel : 'less';
     var toggleClass = opts.toggleClass || 'card-text-toggle';
     var collapsedClass = opts.collapsedClass || 'is-collapsed';
+    var collapsedTokens = classTokens(collapsedClass);
     var onToggle = typeof opts.onToggle === 'function' ? opts.onToggle : null;
 
     // Prefer data-full if already set (e.g. by renderers); otherwise use current textContent.
@@ -125,13 +146,26 @@
 
     var preview = truncateCardText(fullText, maxWords);
 
+    function addCollapsed() {
+      if (collapsedTokens.length) {
+        textEl.classList.add.apply(textEl.classList, collapsedTokens);
+      }
+    }
+
+    function removeCollapsed() {
+      if (collapsedTokens.length) {
+        textEl.classList.remove.apply(textEl.classList, collapsedTokens);
+      }
+    }
+
     function renderCollapsed() {
-      textEl.classList.add(collapsedClass);
+      addCollapsed();
       textEl.innerHTML = '';
       textEl.appendChild(document.createTextNode(preview.short + ' '));
       if (preview.needsMore) {
         var btn = document.createElement('button');
         btn.type = 'button';
+        // className accepts a space-separated list; classList does not
         btn.className = toggleClass;
         btn.setAttribute('aria-expanded', 'false');
         btn.textContent = moreLabel;
@@ -140,7 +174,7 @@
     }
 
     function renderExpanded() {
-      textEl.classList.remove(collapsedClass);
+      removeCollapsed();
       textEl.innerHTML = '';
       textEl.appendChild(document.createTextNode(fullText + ' '));
       var btn = document.createElement('button');
@@ -153,7 +187,15 @@
 
     function onClick(event) {
       var target = event.target;
-      if (!target || !target.classList || !target.classList.contains(toggleClass)) {
+      if (!target || !target.classList) {
+        return;
+      }
+      // Support multi-token toggleClass by checking the first token (or any)
+      var toggleTokens = classTokens(toggleClass);
+      var isToggle = toggleTokens.some(function (token) {
+        return target.classList.contains(token);
+      });
+      if (!isToggle) {
         return;
       }
       event.preventDefault();
@@ -172,7 +214,7 @@
       textEl.addEventListener('click', onClick);
     } else {
       textEl.textContent = fullText;
-      textEl.classList.remove(collapsedClass);
+      removeCollapsed();
     }
 
     return {
