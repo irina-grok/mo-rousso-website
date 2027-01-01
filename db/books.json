@@ -1,6 +1,6 @@
 {
   "source": "Amazon product pages and high-fidelity cover images",
-  "note": "Cover images extracted from Amazon landing images where available; others use public high-resolution covers sourced from Amazon product pages. Original product descriptions preserved.",
+  "note": "Cover images use Amazon high-res landing images or public high-fidelity sources (e.g. SA Examiner). Freedom Machine and Zero to AI Hero covers left empty pending stable Amazon image extraction (bot protection). Original descriptions preserved.",
   "books": [
     {
       "id": "let-ai-do-it",
