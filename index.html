@@ -64,28 +64,7 @@
       <div class="container">
         <h2>Books by Mo Rousso</h2>
         <p class="section-intro">Practical AI playbooks for founders and leadership teams—secondary to starting a conversation with Mo.</p>
-        <div class="books-grid">
-          <article class="book-card">
-            <h3>Let AI Do It</h3>
-            <p>Demystifies AI for skeptical owners with practical ways to augment teams—not replace them.</p>
-            <a href="https://www.amazon.com/dp/B0DY7TJPSG" target="_blank" rel="noopener">View on Amazon</a>
-          </article>
-          <article class="book-card">
-            <h3>How to Build an AI-Powered Business Without Losing Control, Trust, or Your Mind (2nd Ed.)</h3>
-            <p>Step-by-step integration so you keep control, trust, and clarity while AI scales operations.</p>
-            <a href="https://www.amazon.com/dp/B0GJFWH4YQ" target="_blank" rel="noopener">View on Amazon</a>
-          </article>
-          <article class="book-card">
-            <h3>Freedom Machine</h3>
-            <p>Build a business that runs without you—AI plus smart teams for automation, scale, and time back.</p>
-            <a href="https://www.amazon.com/dp/B0F2Z5RDNB" target="_blank" rel="noopener">View on Amazon</a>
-          </article>
-          <article class="book-card">
-            <h3>Zero to AI Hero</h3>
-            <p>Founder’s playbook for creating unstoppable AI-first businesses with discipline and governance.</p>
-            <a href="https://www.amazon.com/dp/B0FHY769ZH" target="_blank" rel="noopener">View on Amazon</a>
-          </article>
-        </div>
+        <div id="books-grid" class="books-grid"></div>
         <div class="cta-group section-cta">
           <a href="https://m.me/61575868675549?ref=website-books" class="btn btn-primary" data-channel="messenger" data-placement="books" target="_blank" rel="noopener">Message Mo on Messenger</a>
           <a href="https://www.linkedin.com/in/morousso/" class="btn btn-secondary" data-channel="linkedin" data-placement="books" target="_blank" rel="noopener">Connect on LinkedIn</a>
@@ -134,10 +113,12 @@
     JS load order (documented in architecture.md):
     1) utils.js         → window.MoUtils (shared card truncate/expand)
     2) testimonials.js  → window.MoTestimonials (DOM carousel; uses MoUtils)
-    3) main.js          → boot: MoTestimonials.init() + CTA dataLayer tracking
+    3) books.js         → window.MoBooks (DOM books grid from JSON)
+    4) main.js          → boot: MoTestimonials.init() + MoBooks.init() + CTA dataLayer tracking
   -->
   <script src="js/utils.js"></script>
   <script src="js/testimonials.js"></script>
+  <script src="js/books.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
