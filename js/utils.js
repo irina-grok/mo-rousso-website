@@ -32,7 +32,7 @@
       .replace(/&/g, '&')
       .replace(/</g, '<')
       .replace(/>/g, '>')
-      .replace(/\"/g, '"')
+      .replace(/"/g, '"')
       .replace(/'/g, '&#39;');
   }
 
@@ -190,7 +190,7 @@
       if (!target || !target.classList) {
         return;
       }
-      // Support multi-token toggleClass by checking the first token (or any)
+      // Support multi-token toggleClass by checking any token
       var toggleTokens = classTokens(toggleClass);
       var isToggle = toggleTokens.some(function (token) {
         return target.classList.contains(token);
