@@ -1,0 +1,38 @@
+{
+  "source": "Amazon product pages and high-fidelity cover images",
+  "note": "Cover images extracted from Amazon landing images where available; others use public high-resolution covers sourced from Amazon product pages. Original product descriptions preserved.",
+  "books": [
+    {
+      "id": "let-ai-do-it",
+      "title": "Let AI Do It",
+      "description": "Demystifies AI for skeptical owners with practical ways to augment teams—not replace them.",
+      "amazonUrl": "https://www.amazon.com/dp/B0DY7TJPSG",
+      "coverImage": "https://m.media-amazon.com/images/I/71p8VdF8bHL._SL1499_.jpg",
+      "asin": "B0DY7TJPSG"
+    },
+    {
+      "id": "how-to-build-ai-powered-business",
+      "title": "How to Build an AI-Powered Business Without Losing Control, Trust, or Your Mind (2nd Ed.)",
+      "description": "Step-by-step integration so you keep control, trust, and clarity while AI scales operations.",
+      "amazonUrl": "https://www.amazon.com/dp/B0GJFWH4YQ",
+      "coverImage": "https://saexaminer.org/wp-content/uploads/2026/07/howtobuildanaibusiness.jpg",
+      "asin": "B0GJFWH4YQ"
+    },
+    {
+      "id": "freedom-machine",
+      "title": "Freedom Machine",
+      "description": "Build a business that runs without you—AI plus smart teams for automation, scale, and time back.",
+      "amazonUrl": "https://www.amazon.com/dp/B0F2Z5RDNB",
+      "coverImage": "",
+      "asin": "B0F2Z5RDNB"
+    },
+    {
+      "id": "zero-to-ai-hero",
+      "title": "Zero to AI Hero",
+      "description": "Founder’s playbook for creating unstoppable AI-first businesses with discipline and governance.",
+      "amazonUrl": "https://www.amazon.com/dp/B0FHY769ZH",
+      "coverImage": "",
+      "asin": "B0FHY769ZH"
+    }
+  ]
+}
