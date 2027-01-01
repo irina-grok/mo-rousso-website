@@ -10,7 +10,8 @@ Static site focused on conversation CTAs (Messenger primary, LinkedIn secondary,
 mo-rousso-website/
 ├── index.html              # Page shell: sections, CTAs, script tags (no business logic inline)
 ├── style.css               # Layout, hero, cards, carousel, sticky CTA, a11y focus
-├── testimonials.json       # Source of truth for LinkedIn recommendations (do not alter wording)
+├── db/
+│   └── testimonials.json   # Source of truth for LinkedIn recommendations (do not alter wording)
 ├── architecture.md         # This document
 ├── README.md
 ├── progress.md / issues.md / suggestions.md
@@ -39,7 +40,7 @@ Scripts are classic (non-module) files so they work on plain static hosting with
 | Function | Purpose |
 |----------|---------|
 | `wordCount(str)` | Whitespace token count |
-| `escapeHtml(str)` | Escape `& < > " '` for safe string insertion |
+| `escapeHtml(str)` | Escape `& < > \" '` for safe string insertion |
 | `initialsFromName(name)` | Up to 2-letter avatar fallback |
 | `truncateCardText(text, maxWords?)` | Returns `{ short, full, needsMore, wordCount }`. Default **30** words. Reusable for any long card body (testimonials, books, FAQ, etc.) |
 | `attachExpandableText(textEl, options?)` | DOM expand/collapse on a text element: **more…** / **less**, `data-full` preserved, optional `onToggle`. Options: `maxWords`, labels, CSS class names |
@@ -50,13 +51,13 @@ Scripts are classic (non-module) files so they work on plain static hosting with
 
 | Function | Purpose |
 |----------|---------|
-| `init(options?)` | `fetch(testimonials.json)`, clear `#testimonials-carousel`, mount carousel |
+| `init(options?)` | `fetch('db/testimonials.json')`, clear `#testimonials-carousel`, mount carousel |
 | `createCard(t, onToggleExpand?)` | Build one card with DOM APIs (avatar/photo, LinkedIn name link, quote). Calls **`MoUtils.attachExpandableText`** for long quotes |
 | `mountCarousel(root, items)` | Prev/next, dots, 8s auto-advance, pause on hover / while expanded |
 
 **Connections:**
 
-- Data: `testimonials.json` (`testimonials[]` with `name`, `headline`, `linkedin`, `photo`, `text`, …)
+- Data: `db/testimonials.json` (`testimonials[]` with `name`, `headline`, `linkedin`, `photo`, `text`, …)
 - Utils: `initialsFromName`, `attachExpandableText` (preview word limit 30)
 - Mount: `#testimonials-carousel` inside `#social-proof`
 
@@ -71,7 +72,7 @@ Scripts are classic (non-module) files so they work on plain static hosting with
 
 ## Testimonials rules
 
-- Recommendation **text must remain original** (see `testimonials.json` `rule` field).
+- Recommendation **text must remain original** (see `db/testimonials.json` `rule` field).
 - Long bodies are only *visually* truncated in the UI via utils; full string stays in `data-full` / JSON.
 - Source note in HTML is an HTML comment only (not shown to visitors).
 

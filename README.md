@@ -21,7 +21,7 @@ Books (Amazon links) and LinkedIn recommendations support trust and authority. T
 | Section | Purpose |
 |---------|---------|
 | **Hero** | Position Mo; primary Messenger CTA + LinkedIn |
-| **Social proof** | Carousel of original LinkedIn recommendations from `testimonials.json` |
+| **Social proof** | Carousel of original LinkedIn recommendations from `db/testimonials.json` |
 | **About** | Authority bio (Tucson / UA, HelioPower, Leadership Lab, books) + soft LinkedIn CTA |
 | **Books** | Four AI-for-small-business titles with working Amazon links |
 | **Contact** | Messenger / LinkedIn / Email side by side |
@@ -35,7 +35,8 @@ Books (Amazon links) and LinkedIn recommendations support trust and authority. T
 mo-rousso-website/
 ├── index.html           # Markup + CTAs (no business logic)
 ├── style.css            # Layout and components
-├── testimonials.json    # LinkedIn recommendations (do not alter wording)
+├── db/
+│   └── testimonials.json # LinkedIn recommendations (do not alter wording)
 ├── architecture.md      # JS structure and function reference
 ├── progress.md          # Implementation log
 ├── issues.md            # Open / resolved issues
@@ -56,7 +57,7 @@ Script load order is fixed: **utils → testimonials → main**. Details: [archi
 ### Testimonials
 
 - Source: [LinkedIn recommendations](https://www.linkedin.com/in/morousso/details/recommendations/?detailScreenTabIndex=0)
-- **Original wording only** — do not shorten, paraphrase, or edit recommendation text in `testimonials.json`
+- **Original wording only** — do not shorten, paraphrase, or edit recommendation text in `db/testimonials.json`
 - Long quotes are truncated in the UI only (30-word preview + **more…** via `MoUtils.attachExpandableText`)
 - Optional `photo` URLs; missing photo → initials avatar
 
@@ -79,7 +80,7 @@ python3 -m http.server 8080
 npx serve .
 ```
 
-Open `http://localhost:8080`. `fetch('testimonials.json')` requires a local server (not `file://`).
+Open `http://localhost:8080`. `fetch('db/testimonials.json')` requires a local server (not `file://`).
 
 ---
 

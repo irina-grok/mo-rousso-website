@@ -6,13 +6,13 @@
  *   1. js/utils.js  → window.MoUtils (truncateCardText, attachExpandableText, escapeHtml, initialsFromName)
  *   2. this file    → window.MoTestimonials.init()
  *
- * Data source: /testimonials.json (original LinkedIn recommendation wording; do not modify text).
+ * Data source: /db/testimonials.json (original LinkedIn recommendation wording; do not modify text).
  * Mount point: #testimonials-carousel inside #social-proof.
  */
 (function (global) {
   'use strict';
 
-  var DATA_URL = 'testimonials.json';
+  var DATA_URL = 'db/testimonials.json';
   var ROOT_SELECTOR = '#testimonials-carousel';
   var PREVIEW_WORDS = 30;
   var AUTO_MS = 8000;
