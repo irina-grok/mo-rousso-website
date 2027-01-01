@@ -162,6 +162,15 @@ body {
   background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem;
   box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
 }
+.book-cover {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
 .book-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: #0f172a; }
 .book-card p { font-size: 0.95rem; color: #475569; margin-bottom: 1rem; }
 .book-card a {
