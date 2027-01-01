@@ -51,3 +51,7 @@ Updated Zero to AI Hero link from search URL to confirmed direct ASIN https://ww
 [2026-12-31, 21:30 MST] [Senior Front-End Developer]
 [Resolved: Tracking Implementation Gap and Attribution Limits]
 Added data-channel/data-placement click listeners that fire standardized cta_click events (channel, placement, copy_variant) into dataLayer when present. Full analytics snippet (GA4/Plausible) still requires Mo's measurement ID to be inserted in <head>. Files changed: index.html.
+
+[2026-12-31, 22:45 MST] [Senior JavaScript Developer]
+[Resolved: Testimonials did not load]
+Moved testimonials.json to db/testimonials.json and updated DATA_URL in js/testimonials.js to 'db/testimonials.json'. Updated architecture.md and README.md with the new file structure. Original recommendation text left unmodified. Root file deleted. Carousel should now load correctly when served over HTTP. Files changed: db/testimonials.json, js/testimonials.js, architecture.md, README.md; deleted testimonials.json.
