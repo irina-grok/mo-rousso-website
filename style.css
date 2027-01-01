@@ -200,6 +200,49 @@ body {
   color: #0f172a;
 }
 
+/* About / Authority */
+.about {
+  background: #ffffff;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #0f172a;
+}
+
+.about-content {
+  max-width: 780px;
+  margin: 0 auto 2.5rem;
+  text-align: left;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 1.25rem;
+}
+
+.about-content .soft-cta {
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 1.5rem;
+}
+
+.about-content .soft-cta a {
+  color: #0084ff;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.about-content .soft-cta a:hover {
+  border-bottom-color: #0084ff;
+}
+
 footer {
   padding: 2rem 1.5rem;
   text-align: center;
