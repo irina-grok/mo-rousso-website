@@ -43,3 +43,7 @@ Reviewed full funnel (index.html, style.css, prior steps). All primary Messenger
 [2026-12-31, 21:15 MST] [Analytics & Growth Lead]
 [Measurement & Iteration Finalized]
 Completed Step 7 review. Confirmed unique Messenger ref parameters across all placements for basic attribution. Documented recommended event taxonomy: cta_click with channel, placement, and copy_variant. Outlined simple A/B testing plan for primary button copy on high-visibility placements (hero, sticky, nav). Funnel readiness remains high. Tracking notes ready for implementation; no code changes required at this stage as recommendations are sufficient for the strategy phase.
+
+[2026-12-31, 21:25 MST] [Senior Front-End Developer]
+[CTA Recognition and Tracking Foundations]
+Added inline Messenger SVG icons to all primary Messenger buttons (hero, section CTAs, contact, sticky) for faster visual recognition. Added data-channel and data-placement attributes on every conversation CTA for future event tracking. Updated Zero to AI Hero Amazon link to confirmed ASIN. Improved button layout to inline-flex for icon alignment. Strengthened focus-visible styles for accessibility. Files changed: index.html, style.css.

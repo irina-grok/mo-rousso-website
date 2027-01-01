@@ -43,3 +43,7 @@ Add a minimal analytics snippet (GA4 recommended for free event tracking; Plausi
 [2026-12-31, 21:15 MST] [Analytics & Growth Lead]
 [Next Measurement Priorities]
 Immediate: Add GA4 (or Plausible) snippet + dataLayer/event listeners for cta_click on all primary/secondary/tertiary CTAs. Parameterize by channel, placement, and copy_variant. Run 14-day baseline after launch. Rank placements by clicks and estimated CTR. A/B test button copy only on hero, sticky, and nav (variants: "Message Mo on Messenger", "Let's Talk", "Get Coaching Insights"). Winner based on click rate then qualitative reply quality. Iterate top placements first. Weekly review of conversation start volume. Funnel is ready; measurement is the growth lever.
+
+[2026-12-31, 21:25 MST] [Senior Front-End Developer]
+[Resolved: Add Messenger icon to primary button / sticky for recognition]
+Implemented inline SVG Messenger icons on all primary Messenger CTAs (hero, section groups, contact, sticky) and updated button display to inline-flex for proper alignment. Data attributes added for future tracking listeners. Files changed: index.html, style.css.

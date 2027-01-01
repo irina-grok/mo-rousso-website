@@ -65,11 +65,35 @@ Testimonials are pulled from Mo's LinkedIn recommendations to build social proof
 
 ---
 
-## Recommended Contact Links (to be configured)
+## Current Architecture
 
-- **Facebook Messenger:** `https://m.me/[Mo's Facebook Page or username]`
-- **LinkedIn:** Profile message or connect link from [linkedin.com/in/morousso](https://www.linkedin.com/in/morousso/)
-- **Email:** Direct mailto or simple contact form that routes to Mo
+Single-page static site:
+- `index.html` — full markup with semantic sections: fixed header nav, hero, social-proof (testimonials), about, books, contact, footer, and sticky floating CTA.
+- `style.css` — all styles (responsive grids, fixed header, sticky CTA, cards, buttons, focus states).
+- Markdown logs: `progress.md`, `issues.md`, `suggestions.md`.
+- No build step, no external assets currently; icons are inline SVGs. All conversation links are direct (m.me, LinkedIn profile, mailto).
+
+## Reference Links
+
+- **Messenger (primary):** https://m.me/61575868675549 (with placement-specific `?ref=website-*` parameters)
+- **LinkedIn profile:** https://www.linkedin.com/in/morousso/
+- **LinkedIn recommendations source:** https://www.linkedin.com/in/morousso/details/recommendations/?detailScreenTabIndex=0
+- **Email:** mailto:mo.rousso@gmail.com
+- **Amazon books:**
+  - Let AI Do It: https://www.amazon.com/dp/B0DY7TJPSG
+  - How to Build an AI-Powered Business (2nd Ed): https://www.amazon.com/dp/B0GJPCKHCW
+  - Freedom Machine: https://www.amazon.com/dp/B0F2Z5RDNB
+  - Zero to AI Hero: https://www.amazon.com/dp/B0FHY769ZH
+
+## Implementation Progress by Step
+
+1. **Hero Section** — Complete. Live benefit-focused headline, primary Messenger CTA with icon, secondary LinkedIn, clean fold.
+2. **Early Social Proof** — Complete. Testimonials section immediately after hero with two public LinkedIn recommendations (three cards).
+3. **About / Authority Section** — Complete. Concise bio with Tucson roots, HelioPower experience, Leadership Lab, and books mention; soft LinkedIn CTA.
+4. **Books Section** — Complete. Four outcome-focused cards with working Amazon links; treated as secondary.
+5. **Clear Conversation CTAs** — Complete. Sticky Message Mo button, dedicated Contact section with three channels, repeated CTAs throughout.
+6. **Reduce Friction** — Complete. Fixed top nav and footer with one-click Messenger/LinkedIn/Email links; no forms.
+7. **Measurement & Iteration** — Partially complete. Unique ref parameters and data-channel/data-placement attributes in place; analytics snippet and event listeners still pending.
 
 ---
 
