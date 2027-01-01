@@ -10,6 +10,7 @@ body {
   line-height: 1.6;
   color: #1a1a1a;
   background: #ffffff;
+  padding-bottom: 80px; /* Space for sticky CTA */
 }
 
 .container {
@@ -329,10 +330,117 @@ body {
   max-width: 680px;
 }
 
+/* Contact / Start a Conversation */
+.contact {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.contact .section-intro {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.contact-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+@media (min-width: 768px) {
+  .contact-options {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+.contact-btn {
+  min-width: 280px;
+}
+
+.btn-tertiary {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-tertiary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.contact .micro-copy {
+  opacity: 0.8;
+  margin-top: 1rem;
+}
+
+/* Sticky / Floating CTA */
+.sticky-cta {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  background: #0084ff;
+  color: #ffffff;
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 50px;
+  box-shadow: 0 6px 20px rgba(0, 132, 255, 0.4);
+  z-index: 1000;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.sticky-cta:hover {
+  background: #0066cc;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 132, 255, 0.5);
+}
+
+@media (max-width: 640px) {
+  .sticky-cta {
+    bottom: 1rem;
+    right: 1rem;
+    left: 1rem;
+    text-align: center;
+    padding: 1rem;
+    font-size: 1.05rem;
+    border-radius: 12px;
+  }
+}
+
 footer {
   padding: 2rem 1.5rem;
   text-align: center;
   font-size: 0.9rem;
   color: #64748b;
   border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+}
+
+.footer-cta {
+  margin-top: 0.75rem;
+}
+
+.footer-cta a {
+  color: #0084ff;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-cta a:hover {
+  text-decoration: underline;
 }
