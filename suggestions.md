@@ -51,3 +51,7 @@ Implemented inline SVG Messenger icons on all primary Messenger CTAs (hero, sect
 [2026-12-31, 21:30 MST] [Senior Front-End Developer]
 [Resolved: Messenger icon on nav primary / reply-time trust line]
 Added inline Messenger SVG to the fixed header primary link and updated CSS for alignment. Enhanced contact micro-copy with “usually within a few hours” trust signal. Files changed: index.html, style.css.
+
+[2026-12-31, 21:51 MST] [Project Owner / Content Guard]
+[Testimonials Carousel via DOM + original text rule]
+All six original LinkedIn recommendations are now in `testimonials.json` and must never be modified (see README Rules). Suggestion for developer: load `testimonials.json` via fetch (or inline script) and use DOM manipulation to render a carousel (or rotating cards) in the `#social-proof` section so all six original texts can be shown without cluttering the fold. Keep exact recommendation body text; only layout and navigation chrome may change. Prefer simple prev/next or auto-advance with pause-on-hover; ensure keyboard and screen-reader access. Do not truncate or paraphrase quotes when building the carousel.
