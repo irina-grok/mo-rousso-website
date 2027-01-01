@@ -11,3 +11,7 @@ Used Facebook Page ID 61575868675549 for the m.me link based on public profile d
 [2026-12-31, 20:35 MST] [Conversion Copywriter]
 Hero CTA Link Testing Needed
 Primary Messenger deep link should be tested end-to-end by a real user (mobile + desktop) to confirm it opens a conversation with Mo. LinkedIn secondary link is profile-only; if Mo enables "Message" button visibility, a direct /messaging link could reduce one click. No other blockers for the hero itself.
+
+[2026-12-31, 20:45 MST] [Social Proof Strategist]
+[Limited Public LinkedIn Recommendations]
+Public LinkedIn profile shows only two full recommendations (Scott Gordon and Inderpreet Wadhwa). Profile states "7 people have recommended Mo" but the remaining five texts are gated behind login. Could not retrieve full recommendation text or additional names/titles without authentication. Used the two available strong quotes (with one condensed excerpt for a third card). Recommend Mo log in and export or share the full set of recommendations for richer social proof.
