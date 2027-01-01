@@ -4,10 +4,6 @@ Issues identified during development of the morousso.com marketing funnel.
 
 ---
 
-[2026-12-31, 20:35 MST] [Conversion Copywriter]
-Hero CTA Link Testing Needed
-Primary Messenger deep link should be tested end-to-end by a real user (mobile + desktop) to confirm it opens a conversation with Mo. LinkedIn secondary link is profile-only; if Mo enables "Message" button visibility, a direct /messaging link could reduce one click. No other blockers for the hero itself.
-
 [2026-12-31, 20:45 MST] [Social Proof Strategist]
 [Limited Public LinkedIn Recommendations]
 Public LinkedIn profile shows only two full recommendations (Scott Gordon and Inderpreet Wadhwa). Profile states "7 people have recommended Mo" but the remaining five texts are gated behind login. Could not retrieve full recommendation text or additional names/titles without authentication. Used the two available strong quotes (with one condensed excerpt for a third card). Recommend Mo log in and export or share the full set of recommendations for richer social proof.
@@ -23,14 +19,6 @@ About copy is based on public sources (LinkedIn, interviews, company sites). Spe
 [2026-12-31, 21:05 MST] [Product Marketing Specialist]
 [Book Links and Descriptions Accuracy]
 Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0GJPCKHCW, B0F2Z5RDNB). Zero to AI Hero uses a search URL because a clean primary US ASIN was not immediately confirmed in public results. Outcome descriptions are synthesized from public Amazon blurbs and series descriptions; confirm exact preferred titles, editions, and short outcome language with Mo. Book covers or images were not added to keep the section lightweight and secondary.
-
-[2026-12-31, 21:10 MST] [UX Conversion Designer]
-[CTA Channel Testing and Email Confirmation]
-Sticky Messenger button and all m.me links still require real-user testing on mobile and desktop to confirm chat opens correctly with Mo. LinkedIn remains a profile link (not a direct compose); a member-specific messaging URL would reduce friction if available. Email uses public mo.rousso@gmail.com from the original site and Facebook page—confirm this is the preferred address and that Mo monitors it. Pre-filled mailto body may be adjusted based on preferred intake language.
-
-[2026-12-31, 20:52 MST] [CRO Friction Specialist]
-[Header Mobile Stacking and Link Testing]
-Fixed header stacks vertically on mobile (<640px) to fit links; may slightly increase initial load height. All new nav and footer links use same Messenger deep link and confirmed email. Still requires end-to-end real-user testing of m.me and LinkedIn on mobile/desktop. LinkedIn remains profile (no direct compose available without member ID). Confirm preferred email address is monitored.
 
 [2026-12-31, 20:55 MST] [Analytics & Growth Lead]
 [Tracking Implementation Gap and Attribution Limits]
