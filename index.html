@@ -130,120 +130,14 @@
 
   <a href="https://m.me/61575868675549?ref=website-sticky" class="sticky-cta" data-channel="messenger" data-placement="sticky" target="_blank" rel="noopener" aria-label="Message Mo on Messenger">Message Mo</a>
 
-  <script>
-  (function () {
-    function wordCount(str) {
-      return (str || '').trim().split(/\s+/).filter(Boolean).length;
-    }
-    function initials(name) {
-      return (name || '?').split(/\s+/).map(function (p) { return p[0]; }).join('').slice(0, 2).toUpperCase();
-    }
-    function truncateWords(text, maxWords) {
-      var words = text.trim().split(/\s+/);
-      if (words.length <= maxWords) return { short: text, needsMore: false };
-      return { short: words.slice(0, maxWords).join(' ') + '\u2026', needsMore: true };
-    }
-    var root = document.getElementById('testimonials-carousel');
-    if (!root) return;
-    var state = { items: [], index: 0, timer: null };
-    function renderCard(t) {
-      var maxPreview = 30;
-      var needsMore = wordCount(t.text) > maxPreview;
-      var truncated = needsMore ? truncateWords(t.text, maxPreview).short : t.text;
-      var photoHtml = t.photo
-        ? '<img class="testimonial-photo" src="' + String(t.photo).replace(/"/g, '"') + '" alt="" width="48" height="48" loading="lazy" referrerpolicy="no-referrer">'
-        : '<div class="testimonial-avatar" aria-hidden="true">' + initials(t.name) + '</div>';
-      var nameHtml = t.linkedin
-        ? '<a href="' + t.linkedin + '" target="_blank" rel="noopener">' + t.name + '</a>'
-        : t.name;
-      var quoteHtml = needsMore
-        ? '<p class="quote quote-collapsed" data-full="' + String(t.text).replace(/"/g, '"') + '">' + truncated +
-          ' <button type="button" class="quote-more" aria-expanded="false">more\u2026</button></p>'
-        : '<p class="quote">' + t.text + '</p>';
-      return '<article class="testimonial-card"><div class="testimonial-header">' + photoHtml +
-        '<div class="testimonial-meta"><strong>' + nameHtml + '</strong><span class="title">' +
-        (t.headline || '') + '</span></div></div>' + quoteHtml + '</article>';
-    }
-    function bindMore(rootEl) {
-      var moreBtn = rootEl.querySelector('.quote-more');
-      if (!moreBtn) return;
-      moreBtn.addEventListener('click', function onMore() {
-        var p = moreBtn.closest('.quote');
-        var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
-        var full = p.getAttribute('data-full');
-        if (expanded) {
-          var tr = truncateWords(full, 30);
-          p.classList.add('quote-collapsed');
-          p.innerHTML = tr.short + ' <button type="button" class="quote-more" aria-expanded="false">more\u2026</button>';
-        } else {
-          p.classList.remove('quote-collapsed');
-          p.innerHTML = full + ' <button type="button" class="quote-more" aria-expanded="true">less</button>';
-        }
-        bindMore(rootEl);
-        restartTimer();
-      });
-    }
-    function render() {
-      if (!state.items.length) {
-        root.innerHTML = '<p class="section-intro">Testimonials loading\u2026</p>';
-        return;
-      }
-      var t = state.items[state.index];
-      var dots = state.items.map(function (_, i) {
-        return '<button type="button" class="carousel-dot' + (i === state.index ? ' active' : '') +
-          '" aria-label="Show testimonial ' + (i + 1) + '" data-i="' + i + '"></button>';
-      }).join('');
-      root.innerHTML = renderCard(t) +
-        '<div class="carousel-controls">' +
-        '<button type="button" class="carousel-btn" data-dir="-1" aria-label="Previous">\u2039</button>' +
-        '<div class="carousel-dots">' + dots + '</div>' +
-        '<button type="button" class="carousel-btn" data-dir="1" aria-label="Next">\u203A</button></div>';
-      root.querySelectorAll('.carousel-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var dir = parseInt(btn.getAttribute('data-dir'), 10);
-          state.index = (state.index + dir + state.items.length) % state.items.length;
-          render(); restartTimer();
-        });
-      });
-      root.querySelectorAll('.carousel-dot').forEach(function (dot) {
-        dot.addEventListener('click', function () {
-          state.index = parseInt(dot.getAttribute('data-i'), 10);
-          render(); restartTimer();
-        });
-      });
-      bindMore(root);
-    }
-    function restartTimer() {
-      if (state.timer) clearInterval(state.timer);
-      state.timer = setInterval(function () {
-        state.index = (state.index + 1) % state.items.length;
-        render();
-      }, 8000);
-    }
-    root.addEventListener('mouseenter', function () { if (state.timer) clearInterval(state.timer); });
-    root.addEventListener('mouseleave', restartTimer);
-    fetch('testimonials.json')
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        state.items = data.testimonials || [];
-        render();
-        restartTimer();
-      })
-      .catch(function () {
-        root.innerHTML = '<p class="section-intro">Unable to load testimonials.</p>';
-      });
-    document.addEventListener('click', function (e) {
-      var el = e.target.closest('[data-channel]');
-      if (!el) return;
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'cta_click',
-        channel: el.getAttribute('data-channel'),
-        placement: el.getAttribute('data-placement') || '',
-        copy_variant: (el.textContent || '').trim().slice(0, 80)
-      });
-    });
-  })();
-  </script>
+  <!--
+    JS load order (documented in architecture.md):
+    1) utils.js         → window.MoUtils (shared card truncate/expand)
+    2) testimonials.js  → window.MoTestimonials (DOM carousel; uses MoUtils)
+    3) main.js          → boot: MoTestimonials.init() + CTA dataLayer tracking
+  -->
+  <script src="js/utils.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
