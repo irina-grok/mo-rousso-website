@@ -6,6 +6,18 @@ This marketing funnel site is designed to drive high-intent conversations with M
 
 ---
 
+## Rules
+
+1. **Testimonials must remain original and unmodified.**  
+   Do not shorten, paraphrase, edit, or alter the wording of any LinkedIn recommendation (or other client testimonial). Use the exact text stored in `testimonials.json`. Attribution (name, title, relationship, date) may be shown, but the recommendation body itself is immutable.  
+   Source of truth: `testimonials.json` and [Mo’s LinkedIn recommendations](https://www.linkedin.com/in/morousso/details/recommendations/?detailScreenTabIndex=0).
+
+2. Primary conversion path is conversation (Messenger first, then LinkedIn, then email)—not book sales.
+
+3. Prefer one-click messaging links over forms.
+
+---
+
 ## Strategy Overview
 
 **Goal:** Maximize direct conversations with Mo.
@@ -17,7 +29,7 @@ This marketing funnel site is designed to drive high-intent conversations with M
 
 Books are featured with working Amazon links as trust-builders and secondary value, not the main conversion path.
 
-Testimonials are pulled from Mo's LinkedIn recommendations to build social proof.
+Testimonials are pulled from Mo's LinkedIn recommendations to build social proof and **must stay original**.
 
 ---
 
@@ -32,8 +44,9 @@ Testimonials are pulled from Mo's LinkedIn recommendations to build social proof
 
 ### 2. Social Proof Early
 - Feature 3–5 strong testimonials from [Mo's LinkedIn recommendations](https://www.linkedin.com/in/morousso/details/recommendations/?detailScreenTabIndex=0)
-- Use real names, titles, and short quotes
+- Use real names, titles, and **original, unmodified** quotes
 - Place this section immediately after the hero so visitors feel trust before scrolling further
+- Full set lives in `testimonials.json` for carousel or expansion
 
 ### 3. About / Authority Section
 - Brief bio reinforcing executive coaching expertise and Tucson roots
@@ -70,6 +83,7 @@ Testimonials are pulled from Mo's LinkedIn recommendations to build social proof
 Single-page static site:
 - `index.html` — full markup with semantic sections: fixed header nav (with Messenger icon), hero, social-proof (testimonials), about, books, contact, footer, and sticky floating CTA. Includes inline script for cta_click event listeners.
 - `style.css` — all styles (responsive grids, fixed header, sticky CTA, cards, buttons, focus states, nav icon alignment).
+- `testimonials.json` — **source of truth** for all LinkedIn recommendations (original, unmodified text). Six recommendations stored; three currently rendered in the social-proof section.
 - Markdown logs: `progress.md`, `issues.md`, `suggestions.md`.
 - No build step, no external assets currently; icons are inline SVGs. All conversation links are direct (m.me, LinkedIn profile, mailto). Tracking foundation is client-side and ready for analytics snippet.
 
@@ -88,7 +102,7 @@ Single-page static site:
 ## Implementation Progress by Step
 
 1. **Hero Section** — Complete. Live benefit-focused headline, primary Messenger CTA with icon, secondary LinkedIn, clean fold.
-2. **Early Social Proof** — Complete. Testimonials section immediately after hero with two public LinkedIn recommendations (three cards).
+2. **Early Social Proof** — Complete. Testimonials section immediately after hero with original LinkedIn recommendations (three cards; full set in `testimonials.json`).
 3. **About / Authority Section** — Complete. Concise bio with Tucson roots, HelioPower experience, Leadership Lab, and books mention; soft LinkedIn CTA.
 4. **Books Section** — Complete. Four outcome-focused cards with working Amazon links; treated as secondary.
 5. **Clear Conversation CTAs** — Complete. Sticky Message Mo button, dedicated Contact section with three channels, repeated CTAs throughout.
