@@ -31,3 +31,7 @@ Analytics snippet and event listeners are not yet added to the live HTML. Placem
 [2027-01-01, 00:28 MST] [QA Specialist]
 [Testimonials failed to load — RESOLVED]
 Browser console InvalidCharacterError on classList.add('quote-collapsed is-collapsed'). Fixed in js/utils.js with classTokens helper + classList.add.apply / remove.apply. Also restored escapeHtml entity encoding. Relative fetch to db/testimonials.json returns 200 on GitHub Pages. After deploy the carousel should populate with original unmodified recommendations. No CTA changes.
+
+[2027-01-01, 00:56 MST] [UX Conversion Designer]
+[Hero personability — RESOLVED]
+Issue #5 requested PNG portrait in front of hero + MP4 behind blue gradient. Implemented responsive circular portrait + muted looping video background with gradient overlay. Conversation CTAs remain the visual and functional priority. External asset URLs used; recommend hosting locally if hotlinking is restricted.
