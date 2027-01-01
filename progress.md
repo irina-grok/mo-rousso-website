@@ -19,3 +19,7 @@ Reviewed repo and strategy. Added a dedicated social-proof section immediately a
 [2026-12-31, 20:50 MST] [Social Proof Strategist]
 [Social Proof Quotes Refined]
 Reviewed and refined the early social proof section. Tightened quotes from Scott Gordon and Inderpreet Wadhwa for higher impact and brevity while preserving authenticity and real names/titles. Kept three cards (two unique recommenders) in the responsive grid immediately after the hero. Source note remains for transparency on the limited public set. Section continues to drive trust before deeper scrolling and repeats the primary Messenger CTA.
+
+[2026-12-31, 20:55 MST] [Brand Storyteller]
+[About / Authority Section Implemented]
+Reviewed current site files and README. Added a concise About section after social proof that reinforces Tucson roots (University of Arizona BS/MBA), three decades of operator-to-founder experience scaling HelioPower, current Leadership Lab and coaching practice focused on disciplined growth with Scaling Up/Metronomics plus practical AI, and published books as thought leadership. Included a soft LinkedIn message CTA plus repeated primary Messenger and secondary LinkedIn buttons. Updated style.css for clean, readable bio layout that supports the funnel.
