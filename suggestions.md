@@ -11,3 +11,7 @@ Consider adding a professional headshot of Mo to the right of the text on larger
 [2026-12-31, 20:35 MST] [Conversion Copywriter]
 Hero Copy and Design Refinements
 Headline is strong and authentic; keep it. For higher conversion, experiment with a more direct benefit line under the headline or a 3-word power phrase. Add a small Messenger icon to the primary button for instant recognition. Once testimonials arrive, place one high-impact quote in the hero as a single line of social proof. Monitor click-through rate on the Messenger button as the key early metric.
+
+[2026-12-31, 20:45 MST] [Social Proof Strategist]
+[Social Proof Enhancements]
+Once full recommendations are available, expand to 4–5 cards and prioritize coaching-era testimonials (post-HelioPower) for stronger relevance to current executive coaching positioning. Add a single short quote line in the hero fold for immediate social proof. Consider photo or LinkedIn profile links for recommenders if available. Test rotating or carousel format on mobile. Request permission to use full quotes and titles; offer to send recommenders a link to the live section. Track Messenger clicks originating from the social-proof section via the ref parameter.
