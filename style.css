@@ -107,14 +107,29 @@ body {
 .testimonial-meta .title { color: #64748b; font-size: 0.875rem; }
 .testimonial-meta a { color: #0f172a; text-decoration: none; }
 .testimonial-meta a:hover { color: #0084ff; }
-.quote { font-size: 1.05rem; line-height: 1.65; color: #1e293b; font-style: italic; }
-.quote-collapsed { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-.quote-more {
-  display: inline; font-style: normal; font-weight: 700; color: #0084ff;
-  cursor: pointer; margin-left: 0.25rem; text-decoration: underline;
-  text-underline-offset: 2px;
+.quote,
+.card-text {
+  font-size: 1.05rem; line-height: 1.65; color: #1e293b; font-style: italic;
 }
-.quote-more:hover { color: #0066cc; }
+/* Expandable card text (shared via js/utils.js) */
+.quote-more,
+.card-text-toggle {
+  display: inline;
+  font-style: normal;
+  font-weight: 700;
+  font-size: inherit;
+  font-family: inherit;
+  color: #0084ff;
+  cursor: pointer;
+  margin-left: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+.quote-more:hover,
+.card-text-toggle:hover { color: #0066cc; }
 .carousel-controls {
   display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.25rem;
 }
