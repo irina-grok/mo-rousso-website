@@ -35,3 +35,7 @@ Sticky Messenger button and all m.me links still require real-user testing on mo
 [2026-12-31, 20:52 MST] [CRO Friction Specialist]
 [Header Mobile Stacking and Link Testing]
 Fixed header stacks vertically on mobile (<640px) to fit links; may slightly increase initial load height. All new nav and footer links use same Messenger deep link and confirmed email. Still requires end-to-end real-user testing of m.me and LinkedIn on mobile/desktop. LinkedIn remains profile (no direct compose available without member ID). Confirm preferred email address is monitored.
+
+[2026-12-31, 20:55 MST] [Analytics & Growth Lead]
+[Tracking Implementation Gap and Attribution Limits]
+No analytics snippet currently present on index.html. Ref parameters on Messenger links provide basic placement signal only if Facebook Page Insights or external UTM capture is configured; they do not automatically flow into site analytics. LinkedIn and email clicks lack any tracking parameters. Without GA4/Plausible + event listeners (or equivalent), click volume by placement and copy cannot be measured accurately. End-to-end Messenger open rates and reply rates remain untracked until Mo or a connected tool reports them. A/B testing of button copy requires either manual weekly swaps or a lightweight client-side implementation that does not yet exist.
