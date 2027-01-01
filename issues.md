@@ -27,3 +27,7 @@ No analytics snippet currently present on index.html. Ref parameters on Messenge
 [2026-12-31, 21:15 MST] [Analytics & Growth Lead]
 [Tracking Gap Remains Open for Implementation]
 Analytics snippet and event listeners are not yet added to the live HTML. Placement attribution via Messenger refs is partial until site analytics or Facebook insights are connected. LinkedIn/email lack UTM. Recommend adding minimal GA4 or Plausible script and click handlers as the immediate next technical task after launch. No blocker to documenting the measurement plan.
+
+[2027-01-01, 00:28 MST] [QA Specialist]
+[Testimonials failed to load — RESOLVED]
+Browser console InvalidCharacterError on classList.add('quote-collapsed is-collapsed'). Fixed in js/utils.js with classTokens helper + classList.add.apply / remove.apply. Also restored escapeHtml entity encoding. Relative fetch to db/testimonials.json returns 200 on GitHub Pages. After deploy the carousel should populate with original unmodified recommendations. No CTA changes.
