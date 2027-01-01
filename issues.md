@@ -15,3 +15,7 @@ Primary Messenger deep link should be tested end-to-end by a real user (mobile +
 [2026-12-31, 20:45 MST] [Social Proof Strategist]
 [Limited Public LinkedIn Recommendations]
 Public LinkedIn profile shows only two full recommendations (Scott Gordon and Inderpreet Wadhwa). Profile states "7 people have recommended Mo" but the remaining five texts are gated behind login. Could not retrieve full recommendation text or additional names/titles without authentication. Used the two available strong quotes (with one condensed excerpt for a third card). Recommend Mo log in and export or share the full set of recommendations for richer social proof.
+
+[2026-12-31, 20:50 MST] [Social Proof Strategist]
+[Recommendation Relevance and Completeness]
+Available public LinkedIn recommendations are from the solar/HelioPower era. While strong for credibility, they are less directly relevant to current executive coaching positioning. Full set of 7 remains inaccessible without login. Coaching-specific client quotes exist on Activate Group site but were not used to stay strictly within the specified LinkedIn source.
