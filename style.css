@@ -248,20 +248,26 @@ button:focus-visible {
   margin-right: auto;
 }
 
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.75rem;
-  margin-bottom: 2rem;
+/* Testimonials Carousel */
+.testimonials-carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto 2rem;
 }
 
-@media (min-width: 768px) {
-  .testimonials-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.carousel-viewport {
+  overflow: hidden;
+  border-radius: 12px;
 }
 
-.testimonial {
+.carousel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.carousel-card {
+  flex: 0 0 100%;
+  min-width: 100%;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
@@ -269,9 +275,10 @@ button:focus-visible {
   text-align: left;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   margin: 0;
+  box-sizing: border-box;
 }
 
-.testimonial .quote {
+.carousel-card .quote {
   font-size: 1.05rem;
   line-height: 1.6;
   color: #1e293b;
@@ -279,14 +286,74 @@ button:focus-visible {
   font-style: italic;
 }
 
-.testimonial footer {
+.carousel-card footer {
   font-size: 0.95rem;
   color: #0f172a;
 }
 
-.testimonial .title {
+.carousel-card footer a {
+  color: #0084ff;
+  text-decoration: none;
+}
+
+.carousel-card footer a:hover {
+  text-decoration: underline;
+}
+
+.carousel-card .title {
   color: #64748b;
   font-size: 0.875rem;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.carousel-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.carousel-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-dot.active,
+.carousel-dot[aria-current="true"] {
+  background: #0084ff;
+  transform: scale(1.2);
 }
 
 .source-note {
