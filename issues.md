@@ -51,15 +51,3 @@ Updated Zero to AI Hero link from search URL to confirmed direct ASIN https://ww
 [2026-12-31, 21:30 MST] [Senior Front-End Developer]
 [Resolved: Tracking Implementation Gap and Attribution Limits]
 Added data-channel/data-placement click listeners that fire standardized cta_click events (channel, placement, copy_variant) into dataLayer when present. Full analytics snippet (GA4/Plausible) still requires Mo's measurement ID to be inserted in <head>. Files changed: index.html.
-
-[2026-12-31, 22:45 MST] [Senior JavaScript Developer]
-[Resolved: Testimonials did not load]
-Moved testimonials.json to db/testimonials.json and updated DATA_URL in js/testimonials.js to 'db/testimonials.json'. Updated architecture.md and README.md with the new file structure. Original recommendation text left unmodified. Root file deleted. Carousel should now load correctly when served over HTTP. Files changed: db/testimonials.json, js/testimonials.js, architecture.md, README.md; deleted testimonials.json.
-
-[2027-01-01, 00:00 MST] [Senior JavaScript Developer]
-[Resolved: There are no pictures of books. (issue #3)]
-Implemented dynamic books section: db/books.json holds titles, descriptions, Amazon URLs, and coverImage fields (Amazon high-res for Let AI Do It; high-fidelity Amazon-sourced covers for How to Build...; empty for the remaining two pending stable Amazon landing image extraction). js/books.js fetches and populates #books-grid with cards including <img class="book-cover"> when present. index.html mount point emptied and script added (load order preserved). main.js inits MoBooks. CSS added for covers. High-fidelity 3D mockups not generated as binary assets; current covers are high-res product images suitable for the secondary books section. Files changed: db/books.json, js/books.js, js/main.js, index.html, style.css, architecture.md, README.md, progress.md, issues.md.
-
-[2027-01-01, 00:05 MST] [Senior Front-End Developer]
-[Resolved: There are no pictures of books. (issue #3) — partial]
-Books section is live with dynamic cards from db/books.json. Stable high-res covers present for Let AI Do It (Amazon) and How to Build an AI-Powered Business (SA Examiner). Freedom Machine and Zero to AI Hero have empty coverImage pending reliable public Amazon image URLs (Amazon blocks automated extraction). Messenger SVG icons added to all primary CTAs for clearer conversion path. Files changed: index.html, style.css, db/books.json.
