@@ -27,3 +27,7 @@ About copy is based on public sources (LinkedIn, interviews, company sites). Spe
 [2026-12-31, 21:05 MST] [Product Marketing Specialist]
 [Book Links and Descriptions Accuracy]
 Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0GJPCKHCW, B0F2Z5RDNB). Zero to AI Hero uses a search URL because a clean primary US ASIN was not immediately confirmed in public results. Outcome descriptions are synthesized from public Amazon blurbs and series descriptions; confirm exact preferred titles, editions, and short outcome language with Mo. Book covers or images were not added to keep the section lightweight and secondary.
+
+[2026-12-31, 21:10 MST] [UX Conversion Designer]
+[CTA Channel Testing and Email Confirmation]
+Sticky Messenger button and all m.me links still require real-user testing on mobile and desktop to confirm chat opens correctly with Mo. LinkedIn remains a profile link (not a direct compose); a member-specific messaging URL would reduce friction if available. Email uses public mo.rousso@gmail.com from the original site and Facebook page—confirm this is the preferred address and that Mo monitors it. Pre-filled mailto body may be adjusted based on preferred intake language.
