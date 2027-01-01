@@ -5,7 +5,8 @@
  * Load order (see index.html):
  *   1. js/utils.js         → window.MoUtils
  *   2. js/testimonials.js  → window.MoTestimonials (uses MoUtils)
- *   3. js/main.js          → calls MoTestimonials.init(), binds CTA tracking
+ *   3. js/books.js         → window.MoBooks
+ *   4. js/main.js          → calls MoTestimonials.init(), MoBooks.init(), binds CTA tracking
  */
 (function (global) {
   'use strict';
@@ -39,6 +40,13 @@
       global.MoTestimonials.init();
     } else {
       console.warn('[main] MoTestimonials not available');
+    }
+
+    // Books section: DOM population from JSON with cover images
+    if (global.MoBooks && typeof global.MoBooks.init === 'function') {
+      global.MoBooks.init();
+    } else {
+      console.warn('[main] MoBooks not available');
     }
   }
 
