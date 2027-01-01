@@ -55,3 +55,7 @@ Added inline Messenger SVG to the fixed header primary link and updated CSS for 
 [2026-12-31, 21:51 MST] [Project Owner / Content Guard]
 [Testimonials Carousel via DOM + original text rule]
 All six original LinkedIn recommendations are now in `testimonials.json` and must never be modified (see README Rules). Suggestion for developer: load `testimonials.json` via fetch (or inline script) and use DOM manipulation to render a carousel (or rotating cards) in the `#social-proof` section so all six original texts can be shown without cluttering the fold. Keep exact recommendation body text; only layout and navigation chrome may change. Prefer simple prev/next or auto-advance with pause-on-hover; ensure keyboard and screen-reader access. Do not truncate or paraphrase quotes when building the carousel.
+
+[2026-12-31, 22:05 MST] [Senior Front-End Developer]
+[Resolved: Testimonials Carousel via DOM + original text rule]
+Implemented accessible carousel that fetches testimonials.json and renders all six original recommendation texts exactly as stored (no truncation or paraphrase). Includes prev/next controls, dots, auto-advance with pause-on-hover/focus, keyboard arrows, and LinkedIn profile links on names. Files changed: index.html, style.css.
