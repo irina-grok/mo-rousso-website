@@ -19,3 +19,7 @@ Once full recommendations are available, expand to 4–5 cards and prioritize co
 [2026-12-31, 20:50 MST] [Social Proof Strategist]
 [Prioritize Coaching Testimonials]
 Request full LinkedIn recommendation texts from Mo and prioritize any post-2019 coaching-era ones. Supplement or replace solar-era quotes with public client testimonials from Activate Group (e.g., Andy Konopacki, CEO of VM3; Caleb Duncan, CEO of Pro Source Home Buyers) for stronger relevance to executive coaching outcomes. Place one ultra-short quote in the hero. Add LinkedIn profile links next to names where available.
+
+[2026-12-31, 20:55 MST] [Brand Storyteller]
+[About Section Authority Enhancements]
+Add a professional headshot of Mo beside the bio text on desktop for stronger personal connection. Include a short list or icons of key credentials (University of Arizona, Scaling Up certified, Activate Group, Leadership Lab founder). Once books section is built, link the AI series mention to the books area. Consider a one-line client outcome or coaching result if approved. Soft LinkedIn CTA is present; test making it more prominent on mobile.
