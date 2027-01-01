@@ -81,9 +81,9 @@ Testimonials are pulled from Mo's LinkedIn recommendations to build social proof
 ## Current Architecture
 
 Single-page static site:
-- `index.html` — full markup with semantic sections: fixed header nav (with Messenger icon), hero, social-proof (testimonials), about, books, contact, footer, and sticky floating CTA. Includes inline script for cta_click event listeners.
-- `style.css` — all styles (responsive grids, fixed header, sticky CTA, cards, buttons, focus states, nav icon alignment).
-- `testimonials.json` — **source of truth** for all LinkedIn recommendations (original, unmodified text). Six recommendations stored; three currently rendered in the social-proof section.
+- `index.html` — full markup with semantic sections: fixed header nav (with Messenger icon), hero, social-proof (testimonials carousel), about, books, contact, footer, and sticky floating CTA. Includes inline script for cta_click event listeners and testimonials carousel (fetches testimonials.json).
+- `style.css` — all styles (responsive layouts, fixed header, sticky CTA, cards, buttons, focus states, nav icon alignment, carousel controls).
+- `testimonials.json` — **source of truth** for all LinkedIn recommendations (original, unmodified text). Six recommendations stored; all six rendered via carousel in the social-proof section.
 - Markdown logs: `progress.md`, `issues.md`, `suggestions.md`.
 - No build step, no external assets currently; icons are inline SVGs. All conversation links are direct (m.me, LinkedIn profile, mailto). Tracking foundation is client-side and ready for analytics snippet.
 
@@ -102,7 +102,7 @@ Single-page static site:
 ## Implementation Progress by Step
 
 1. **Hero Section** — Complete. Live benefit-focused headline, primary Messenger CTA with icon, secondary LinkedIn, clean fold.
-2. **Early Social Proof** — Complete. Testimonials section immediately after hero with original LinkedIn recommendations (three cards; full set in `testimonials.json`).
+2. **Early Social Proof** — Complete. Testimonials section immediately after hero with accessible carousel of all six original LinkedIn recommendations (loaded from `testimonials.json`).
 3. **About / Authority Section** — Complete. Concise bio with Tucson roots, HelioPower experience, Leadership Lab, and books mention; soft LinkedIn CTA.
 4. **Books Section** — Complete. Four outcome-focused cards with working Amazon links; treated as secondary.
 5. **Clear Conversation CTAs** — Complete. Sticky Message Mo button, dedicated Contact section with three channels, repeated CTAs throughout.
