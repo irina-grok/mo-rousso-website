@@ -4,18 +4,10 @@ Issues identified during development of the morousso.com marketing funnel.
 
 ---
 
-[2026-12-31, 20:45 MST] [Social Proof Strategist]
-[Limited Public LinkedIn Recommendations]
-Public LinkedIn profile shows only two full recommendations (Scott Gordon and Inderpreet Wadhwa). Profile states "7 people have recommended Mo" but the remaining five texts are gated behind login. Could not retrieve full recommendation text or additional names/titles without authentication. Used the two available strong quotes (with one condensed excerpt for a third card). Recommend Mo log in and export or share the full set of recommendations for richer social proof.
+(LinkedIn recommendations limited access and relevance notes cleared — full set now in testimonials.json; see task to close issue #6.)
 
-[2026-12-31, 20:50 MST] [Social Proof Strategist]
-[Recommendation Relevance and Completeness]
-Available public LinkedIn recommendations are from the solar/HelioPower era. While strong for credibility, they are less directly relevant to current executive coaching positioning. Full set of 7 remains inaccessible without login. Coaching-specific client quotes exist on Activate Group site but were not used to stay strictly within the specified LinkedIn source.
+(Book links and descriptions accuracy notes cleared — covered by remaining covers task and confirmation process.)
 
 [2026-12-31, 20:55 MST] [Brand Storyteller]
 [Bio Accuracy and Specificity]
-About copy is based on public sources (LinkedIn, interviews, company sites). Specific details such as exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes should be confirmed with Mo for maximum credibility and to avoid any overstatement. Books are mentioned generally; individual Amazon links will be added in the dedicated Books section.
-
-[2026-12-31, 21:05 MST] [Product Marketing Specialist]
-[Book Links and Descriptions Accuracy]
-Amazon links for the first three books use direct product pages (B0DY7TJPSG, B0GJPCKHCW, B0F2Z5RDNB). Zero to AI Hero uses a search URL because a clean primary US ASIN was not immediately confirmed in public results. Outcome descriptions are synthesized from public Amazon blurbs and series descriptions; confirm exact preferred titles, editions, and short outcome language with Mo. Book covers or images were not added to keep the section lightweight and secondary.
+About copy is based on public sources (LinkedIn, interviews, company sites). Specific details such as exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes should be confirmed with Mo for maximum credibility and to avoid any overstatement. (Now tasked for human confirmation.)
