@@ -23,6 +23,12 @@
       "result": "Source high-resolution cover images for the two remaining books in the AI series and add them to db/books.json (coverImage fields). Update the books section in the site to display all four books with covers where available. Verify Amazon links are correct and working. Update progress.md and clear related accuracy notes from issues.md. Ensure books remain secondary to conversation CTAs.",
       "professionals": ["Product Marketing Specialist"],
       "labels": ["book"]
+    },
+    {
+      "title": "Document measurement ID setup",
+      "result": "Update the Tracking section in README.md with clear instructions for inserting a GA4 or Plausible snippet in the <head> once a measurement ID is provided. Document the existing client-side cta_click dataLayer events (channel/placement/copy_variant), event naming conventions, and the simple A/B plan for button copy. Note that full measurement is partially complete pending the ID. Update issues.md and progress.md accordingly.",
+      "professionals": ["Analytics & Growth Lead"],
+      "labels": ["analytics", "measurement"]
     }
   ]
 }
