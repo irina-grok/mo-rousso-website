@@ -29,6 +29,12 @@
       "result": "Reach out to Mo (or flag for human review) to confirm specific bio details in the About section: exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes. Update the About copy and issues.md once confirmed to avoid any overstatement. Use label human as this requires owner input.",
       "professionals": ["Brand Storyteller"],
       "labels": ["human", "help wanted"]
+    },
+    {
+      "title": "Generate 8am status report",
+      "result": "As Agent Automation Manager, produce a concise daily status report summarizing open issues and progress. Most important open issue is #5 (Hero section is not very personable) — verify local assets are live and close it. Also note #6 and #7 remain open. Post the report as a comment on the relevant issues or update report.md.",
+      "professionals": ["Agent Automation Manager"],
+      "labels": ["report"]
     }
   ]
 }
