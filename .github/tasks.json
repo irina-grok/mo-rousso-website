@@ -17,6 +17,12 @@
       "result": "Update README.md to include: the deployment link (GitHub Pages or live URL), the website's goals (maximize high-intent conversations via Messenger/LinkedIn/email), and technical improvements available at the rate of $250 per hour. Add a menu estimating hours, for example: connecting this site to Mo's domain (discount to free), incorporating Calendly booking, or setting up up to 5 professional email inboxes is 30 minutes per task plus existing service(s) access setup tutoring (if needed). Adding an admin dashboard behind personal login so he/his developer can update book listings, publish/edit/delete blog articles, or receive weekly/daily updates on KPIs (1-4 hours per functionality and 30-minute meeting to define scope). Note that more complex software solutions are available upon request via darkmodedevs.com/contact or call/text Fernando 520-809-5210. Close or update issue #7 accordingly.",
       "professionals": ["Documentation Specialist", "Analytics & Growth Lead"],
       "labels": ["documentation", "analytics"]
+    },
+    {
+      "title": "Document measurement ID setup",
+      "result": "Update the Tracking section in README.md with clear instructions for inserting a GA4 or Plausible snippet in the <head> once a measurement ID is provided. Document the existing client-side cta_click dataLayer events (channel/placement/copy_variant), event naming conventions, and the simple A/B plan for button copy. Note that full measurement is partially complete pending the ID. Update issues.md and progress.md accordingly.",
+      "professionals": ["Analytics & Growth Lead"],
+      "labels": ["analytics", "measurement"]
     }
   ]
 }
