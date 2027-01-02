@@ -5,30 +5,6 @@
       "result": "Verify that the hero section uses local assets profile-mo.png (full portrait on right of CTAs) and hero-video.mp4 (with 15% blue gradient overlay). Confirm the implementation makes the hero more personable. Then close GitHub issue #5 as Done with a comment summarizing the update and referencing the local assets.",
       "professionals": ["QA Specialist", "Senior Front-End Developer"],
       "labels": ["qa", "frontend"]
-    },
-    {
-      "title": "Close LinkedIn Recommendations issue #6",
-      "result": "Confirm that all six original unmodified LinkedIn recommendations are present in db/testimonials.json and that the accessible carousel renders them correctly (with expand/collapse for long quotes). Then close GitHub issue #6 as Done with a comment noting that the full set is now available and populated in the Testimonials section.",
-      "professionals": ["Social Proof Strategist", "QA Specialist"],
-      "labels": ["qa"]
-    },
-    {
-      "title": "Update README with rates and services",
-      "result": "Update README.md to include: the deployment link (GitHub Pages or live URL), the website's goals (maximize high-intent conversations via Messenger/LinkedIn/email), and technical improvements available at the rate of $250 per hour. Add a menu estimating hours, for example: connecting this site to Mo's domain (discount to free), incorporating Calendly booking, or setting up up to 5 professional email inboxes is 30 minutes per task plus existing service(s) access setup tutoring (if needed). Adding an admin dashboard behind personal login so he/his developer can update book listings, publish/edit/delete blog articles, or receive weekly/daily updates on KPIs (1-4 hours per functionality and 30-minute meeting to define scope). Note that more complex software solutions are available upon request via darkmodedevs.com/contact or call/text Fernando 520-809-5210. Close or update issue #7 accordingly.",
-      "professionals": ["Documentation Specialist", "Analytics & Growth Lead"],
-      "labels": ["documentation", "analytics"]
-    },
-    {
-      "title": "Document measurement ID setup",
-      "result": "Update the Tracking section in README.md with clear instructions for inserting a GA4 or Plausible snippet in the <head> once a measurement ID is provided. Document the existing client-side cta_click dataLayer events (channel/placement/copy_variant), event naming conventions, and the simple A/B plan for button copy. Note that full measurement is partially complete pending the ID. Update issues.md and progress.md accordingly.",
-      "professionals": ["Analytics & Growth Lead"],
-      "labels": ["analytics", "measurement"]
-    },
-    {
-      "title": "Confirm bio accuracy with Mo",
-      "result": "Reach out to Mo (or flag for human review) to confirm specific bio details in the About section: exact years at HelioPower, full Leadership Lab description, and precise book titles/outcomes. Update the About copy and issues.md once confirmed to avoid any overstatement. Use label human as this requires owner input.",
-      "professionals": ["Brand Storyteller"],
-      "labels": ["human", "help wanted"]
     }
   ]
 }
