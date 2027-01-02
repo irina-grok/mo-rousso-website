@@ -5,6 +5,12 @@
       "result": "Verify that the hero section uses local assets profile-mo.png (full portrait on right of CTAs) and hero-video.mp4 (with 15% blue gradient overlay). Confirm the implementation makes the hero more personable. Then close GitHub issue #5 as Done with a comment summarizing the update and referencing the local assets.",
       "professionals": ["QA Specialist", "Senior Front-End Developer"],
       "labels": ["qa", "frontend"]
+    },
+    {
+      "title": "Close LinkedIn Recommendations Issue #6",
+      "result": "Confirm that all six original unmodified LinkedIn recommendations are present in db/testimonials.json and that the accessible carousel renders them correctly (with expand/collapse for long quotes). Then close GitHub issue #6 as Done with a comment noting that the full set is now available and populated in the Testimonials section.",
+      "professionals": ["Social Proof Strategist", "QA Specialist"],
+      "labels": ["qa"]
     }
   ]
 }
